@@ -6,6 +6,14 @@
     <title>Document</title>
 </head>
 <body>
-    <?php echo "Hello!"?>
+    <?php echo "Hello!"
+        FORM CON 6 CAMPI DI INPUT
+        -hp
+        -def
+        -atk
+        -sdef
+        -satk
+        -speed
+    ?>
 </body>
 </html>
